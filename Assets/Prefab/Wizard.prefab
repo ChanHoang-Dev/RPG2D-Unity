@@ -20,6 +20,7 @@ GameObject:
   - component: {fileID: 7896359740007422001}
   - component: {fileID: 53229035417926737}
   - component: {fileID: 5948322937448086850}
+  - component: {fileID: 3326750240881940066}
   m_Layer: 7
   m_Name: Wizard
   m_TagString: Player
@@ -37,7 +38,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -19.11, y: -4.85, z: 0}
-  m_LocalScale: {x: 1.1, y: 1.1, z: 1}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6999423772036811184}
@@ -86,7 +87,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1832693521
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_Sprite: {fileID: 4723107735738678597, guid: ebcde10898740d94b90bb69e74dcd160, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -210,6 +211,17 @@ MonoBehaviour:
   airControlMultiplier: 0.8
   jumpForce: 8
   IsBandit: 0
+  enableWallCheck: 1
+  obstacleLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  wallCheckDistance: 0.05
+  wallCheckHeightRatio: 0.9
+  debugWallCheck: 0
+  IsArcher: 0
+  archerJumpStateName: Knight_White-Jump
+  archerApexNormalizedTime: 0.48
+  archerApexVelocityThreshold: 0.5
 --- !u!114 &6043518880923895826
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -314,7 +326,6 @@ MonoBehaviour:
   projectilePrefab: {fileID: 7191464877591464996, guid: fa79b6ad27453c84280ee298a1a661e0, type: 3}
   attackKey: 106
   attackCooldown: 0.6
-  damage: 10
   projectileSpeed: 8
   projectileLifeTime: 3
   enemyLayer:
@@ -322,6 +333,40 @@ MonoBehaviour:
     m_Bits: 134213888
   attackTrigger: Attack
   useAnimationEvent: 0
+--- !u!114 &3326750240881940066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 488080195339765258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dac9a395967dedf4e9d30b2ffbb3a811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  purplePrefab: {fileID: 8805089626654094703, guid: 69e3012ba6efbc945abfd8e59b925f85, type: 3}
+  firePrefab: {fileID: 7231749823221825957, guid: 50df6cb7c2af6f04e9adb6734f471859, type: 3}
+  castKey: 107
+  cooldown: 2
+  ownerCombat: {fileID: 7896359740007422001}
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 134213888
+  damageMultiplier: 2
+  allowMiss: 0
+  fallbackDamage: 1
+  fireDelaySeconds: 1.3667
+  damageDelaySeconds: 0.6333
+  fallbackLifetime: 3
+  purpleFollowsWizard: 1
+  purpleOffset: {x: -1.2, y: -1.9}
+  searchRadius: 15
+  fireImpactOffset: {x: 3.4, y: 2}
+  noTargetDistance: 3.4
+  damageBoxSize: {x: 2.3, y: 1}
+  damageBoxCenterY: 0.45
+  effectScale: 1
 --- !u!1 &3514350682312123331
 GameObject:
   m_ObjectHideFlags: 0

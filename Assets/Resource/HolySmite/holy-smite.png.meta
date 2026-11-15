@@ -1,0 +1,2809 @@
+fileFormatVersion: 2
+guid: 1af546f2935721c4ea6528dbd6ddcdb1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5205908716650750477
+    second: holy-smite_0
+  - first:
+      213: -4451836726003756452
+    second: holy-smite_1
+  - first:
+      213: 1293958662080134281
+    second: holy-smite_2
+  - first:
+      213: 2000506974354339498
+    second: holy-smite_3
+  - first:
+      213: 5639198867895677836
+    second: holy-smite_4
+  - first:
+      213: -1824365983267235070
+    second: holy-smite_5
+  - first:
+      213: 5330817076775006716
+    second: holy-smite_6
+  - first:
+      213: -3714445563910914814
+    second: holy-smite_7
+  - first:
+      213: -7518689001144867502
+    second: holy-smite_8
+  - first:
+      213: -4670741232541792643
+    second: holy-smite_9
+  - first:
+      213: -7814952681890454112
+    second: holy-smite_10
+  - first:
+      213: -1411565340756022076
+    second: holy-smite_11
+  - first:
+      213: -4571452148751564104
+    second: holy-smite_12
+  - first:
+      213: -1016766194737804200
+    second: holy-smite_13
+  - first:
+      213: 8240644154575341619
+    second: holy-smite_14
+  - first:
+      213: -3309960489230331286
+    second: holy-smite_15
+  - first:
+      213: 5121049974726710406
+    second: holy-smite_16
+  - first:
+      213: 4334020496898060250
+    second: holy-smite_17
+  - first:
+      213: -6856419710895648358
+    second: holy-smite_18
+  - first:
+      213: -1761473944602857890
+    second: holy-smite_19
+  - first:
+      213: -7853912164708628383
+    second: holy-smite_20
+  - first:
+      213: -575042639763514394
+    second: holy-smite_21
+  - first:
+      213: -834236380293383901
+    second: holy-smite_22
+  - first:
+      213: -5824444769634321757
+    second: holy-smite_23
+  - first:
+      213: -5474966313253621184
+    second: holy-smite_24
+  - first:
+      213: -4097448279744359751
+    second: holy-smite_25
+  - first:
+      213: 7269185055971127884
+    second: holy-smite_26
+  - first:
+      213: 4941590351854525354
+    second: holy-smite_27
+  - first:
+      213: -8706695422732434495
+    second: holy-smite_28
+  - first:
+      213: -1974024746628088254
+    second: holy-smite_29
+  - first:
+      213: 7611259028002286250
+    second: holy-smite_30
+  - first:
+      213: 5102634396130560095
+    second: holy-smite_31
+  - first:
+      213: 6015977066422339818
+    second: holy-smite_32
+  - first:
+      213: 7414154573415666851
+    second: holy-smite_33
+  - first:
+      213: 2186740565846765149
+    second: holy-smite_34
+  - first:
+      213: 8596565973689183511
+    second: holy-smite_35
+  - first:
+      213: -8290970126163454467
+    second: holy-smite_36
+  - first:
+      213: 3653259477225169977
+    second: holy-smite_37
+  - first:
+      213: 8261033232994606867
+    second: holy-smite_38
+  - first:
+      213: 1677748544663399753
+    second: holy-smite_39
+  - first:
+      213: 4553868125210625009
+    second: holy-smite_40
+  - first:
+      213: -8811997043301493173
+    second: holy-smite_41
+  - first:
+      213: -7114926119796910268
+    second: holy-smite_42
+  - first:
+      213: -4520724235532779217
+    second: holy-smite_43
+  - first:
+      213: 8045251430634591250
+    second: holy-smite_44
+  - first:
+      213: 1191371264469465209
+    second: holy-smite_45
+  - first:
+      213: 1922694707155596245
+    second: holy-smite_46
+  - first:
+      213: -1715676592951487445
+    second: holy-smite_47
+  - first:
+      213: -6208452437204915074
+    second: holy-smite_48
+  - first:
+      213: -5929251954276053191
+    second: holy-smite_49
+  - first:
+      213: 6592898710404891578
+    second: holy-smite_50
+  - first:
+      213: 1190353593763044605
+    second: holy-smite_51
+  - first:
+      213: 1207975808218045676
+    second: holy-smite_52
+  - first:
+      213: -2894034710456414423
+    second: holy-smite_53
+  - first:
+      213: 2103742044064587308
+    second: holy-smite_54
+  - first:
+      213: -1130446642095591721
+    second: holy-smite_55
+  - first:
+      213: 4453212579314112051
+    second: holy-smite_56
+  - first:
+      213: 5453514808012687869
+    second: holy-smite_57
+  - first:
+      213: 8169417851186483584
+    second: holy-smite_58
+  - first:
+      213: -3529224819944486015
+    second: holy-smite_59
+  - first:
+      213: -5955871069104665106
+    second: holy-smite_60
+  - first:
+      213: 8576870939697210095
+    second: holy-smite_61
+  - first:
+      213: 8907617766321072184
+    second: holy-smite_62
+  - first:
+      213: -2838884667422464807
+    second: holy-smite_63
+  - first:
+      213: -5226422144998231885
+    second: holy-smite_64
+  - first:
+      213: 4474257609759216853
+    second: holy-smite_65
+  - first:
+      213: -3145135559237258808
+    second: holy-smite_66
+  - first:
+      213: 2368895447742714720
+    second: holy-smite_67
+  - first:
+      213: 1410168687356667231
+    second: holy-smite_68
+  - first:
+      213: -4123781799020546802
+    second: holy-smite_69
+  - first:
+      213: 7597213663863491546
+    second: holy-smite_70
+  - first:
+      213: -7355247807837521436
+    second: holy-smite_71
+  - first:
+      213: 1300677516661231242
+    second: holy-smite_72
+  - first:
+      213: -6885277264617326530
+    second: holy-smite_73
+  - first:
+      213: 4229133018131058012
+    second: holy-smite_74
+  - first:
+      213: -6889976948218888155
+    second: holy-smite_75
+  - first:
+      213: -8863310669715769148
+    second: holy-smite_76
+  - first:
+      213: 778789901423994870
+    second: holy-smite_77
+  - first:
+      213: -426390647423742296
+    second: holy-smite_78
+  - first:
+      213: -4970282936035428907
+    second: holy-smite_79
+  - first:
+      213: -3055285129480914795
+    second: holy-smite_80
+  - first:
+      213: 3786954325776002001
+    second: holy-smite_81
+  - first:
+      213: -9188706080837931017
+    second: holy-smite_82
+  - first:
+      213: 7310698890517119730
+    second: holy-smite_83
+  - first:
+      213: -4865856569335762808
+    second: holy-smite_84
+  - first:
+      213: -4686403692379869538
+    second: holy-smite_85
+  - first:
+      213: -6529754807135415017
+    second: holy-smite_86
+  - first:
+      213: 8726239635790703021
+    second: holy-smite_87
+  - first:
+      213: 6140494895397205426
+    second: holy-smite_88
+  - first:
+      213: 2566406970264377674
+    second: holy-smite_89
+  - first:
+      213: -599552052848629124
+    second: holy-smite_90
+  - first:
+      213: -6116870091023111642
+    second: holy-smite_91
+  - first:
+      213: 5966939421620874678
+    second: holy-smite_92
+  - first:
+      213: 3337308120461559852
+    second: holy-smite_93
+  - first:
+      213: -6226317320935400242
+    second: holy-smite_94
+  - first:
+      213: 496637080970031381
+    second: holy-smite_95
+  - first:
+      213: 7345930837969459170
+    second: holy-smite_96
+  - first:
+      213: 2266060275789346206
+    second: holy-smite_97
+  - first:
+      213: -6649647518221342009
+    second: holy-smite_98
+  - first:
+      213: 7810382430939999291
+    second: holy-smite_99
+  - first:
+      213: -5010763774393239405
+    second: holy-smite_100
+  - first:
+      213: 2006471260295201632
+    second: holy-smite_101
+  - first:
+      213: 4360455569553794964
+    second: holy-smite_102
+  - first:
+      213: -634015036266526442
+    second: holy-smite_103
+  - first:
+      213: -6152680079094199716
+    second: holy-smite_104
+  - first:
+      213: 8348867034992318536
+    second: holy-smite_105
+  - first:
+      213: -7721337615026393740
+    second: holy-smite_106
+  - first:
+      213: 321381842183049753
+    second: holy-smite_107
+  - first:
+      213: -1992403153170348116
+    second: holy-smite_108
+  - first:
+      213: -1238955957819069589
+    second: holy-smite_109
+  - first:
+      213: -1258086982427485203
+    second: holy-smite_110
+  - first:
+      213: -5026814292364427973
+    second: holy-smite_111
+  - first:
+      213: -6312753649640570674
+    second: holy-smite_112
+  - first:
+      213: 2908232492169564965
+    second: holy-smite_113
+  - first:
+      213: 7668149417889515676
+    second: holy-smite_114
+  - first:
+      213: 3978536874484366204
+    second: holy-smite_115
+  - first:
+      213: -9198449260168968444
+    second: holy-smite_116
+  - first:
+      213: -4651883333150012769
+    second: holy-smite_117
+  - first:
+      213: 7004149282830753008
+    second: holy-smite_118
+  - first:
+      213: 8180444337694681086
+    second: holy-smite_119
+  - first:
+      213: 2374499582579671698
+    second: holy-smite_120
+  - first:
+      213: -9045293766225310414
+    second: holy-smite_121
+  - first:
+      213: -298451397134445286
+    second: holy-smite_122
+  - first:
+      213: 6110016504804254658
+    second: holy-smite_123
+  - first:
+      213: -4539422892527547425
+    second: holy-smite_124
+  - first:
+      213: -9157912848183761517
+    second: holy-smite_125
+  - first:
+      213: 651342788583660608
+    second: holy-smite_126
+  - first:
+      213: -6513760303213399720
+    second: holy-smite_127
+  - first:
+      213: 2922929390786606461
+    second: holy-smite_128
+  - first:
+      213: -407173572661524224
+    second: holy-smite_129
+  - first:
+      213: 3132839772328046325
+    second: holy-smite_130
+  - first:
+      213: 763563518120674513
+    second: holy-smite_131
+  - first:
+      213: 1389690353433126857
+    second: holy-smite_132
+  - first:
+      213: 5670921155905238195
+    second: holy-smite_133
+  - first:
+      213: 5022944145063512744
+    second: holy-smite_134
+  - first:
+      213: -6569957512788729383
+    second: holy-smite_135
+  - first:
+      213: 6941789337928328330
+    second: holy-smite_136
+  - first:
+      213: 408215748784833734
+    second: holy-smite_137
+  - first:
+      213: 3204482310422519408
+    second: holy-smite_138
+  - first:
+      213: 8963440722434981496
+    second: holy-smite_139
+  - first:
+      213: -3062179213457484413
+    second: holy-smite_140
+  - first:
+      213: -775748654362307141
+    second: holy-smite_141
+  - first:
+      213: 5365649475734240933
+    second: holy-smite_142
+  - first:
+      213: 6349111663043363144
+    second: holy-smite_143
+  - first:
+      213: -911297699268329254
+    second: holy-smite_144
+  - first:
+      213: 600671037990790743
+    second: holy-smite_145
+  - first:
+      213: 6268255361064897698
+    second: holy-smite_146
+  - first:
+      213: -1326063597463018517
+    second: holy-smite_147
+  - first:
+      213: 5622034056373063087
+    second: holy-smite_148
+  - first:
+      213: -6693324417870293778
+    second: holy-smite_149
+  - first:
+      213: 1345912546778980110
+    second: holy-smite_150
+  - first:
+      213: 1453326705579674268
+    second: holy-smite_151
+  - first:
+      213: -2713429385878756684
+    second: holy-smite_152
+  - first:
+      213: -5082640080243064546
+    second: holy-smite_153
+  - first:
+      213: -7269211255208507692
+    second: holy-smite_154
+  - first:
+      213: -8596572544830511561
+    second: holy-smite_155
+  - first:
+      213: -6815843486449757987
+    second: holy-smite_156
+  - first:
+      213: 8652593416594267201
+    second: holy-smite_157
+  - first:
+      213: -426950043671112811
+    second: holy-smite_158
+  - first:
+      213: -5018428555786442860
+    second: holy-smite_159
+  - first:
+      213: -1720988213241947817
+    second: holy-smite_160
+  - first:
+      213: -5929870193135014707
+    second: holy-smite_161
+  - first:
+      213: -4907166518567032327
+    second: holy-smite_162
+  - first:
+      213: 5243017715485702116
+    second: holy-smite_163
+  - first:
+      213: -2643137716622235694
+    second: holy-smite_164
+  - first:
+      213: -7930226390032923105
+    second: holy-smite_165
+  - first:
+      213: -894195852066649635
+    second: holy-smite_166
+  - first:
+      213: 4125154096211706739
+    second: holy-smite_167
+  - first:
+      213: -3199577595202864037
+    second: holy-smite_168
+  - first:
+      213: -3623943798660974051
+    second: holy-smite_169
+  - first:
+      213: 6547955407208357560
+    second: holy-smite_170
+  - first:
+      213: 6613027187746762594
+    second: holy-smite_171
+  - first:
+      213: -2552141271646654967
+    second: holy-smite_172
+  - first:
+      213: 6869045064249786134
+    second: holy-smite_173
+  - first:
+      213: -569127148931746701
+    second: holy-smite_174
+  - first:
+      213: -1626990209830400538
+    second: holy-smite_175
+  - first:
+      213: -5726121731392539092
+    second: holy-smite_176
+  - first:
+      213: 1620394381001889576
+    second: holy-smite_177
+  - first:
+      213: -6140701309706348333
+    second: holy-smite_178
+  - first:
+      213: 2029726060889076997
+    second: holy-smite_179
+  - first:
+      213: -1519860902334364948
+    second: holy-smite_180
+  - first:
+      213: 2168379989226512682
+    second: holy-smite_181
+  - first:
+      213: -691467716168605530
+    second: holy-smite_182
+  - first:
+      213: -1521139284105336948
+    second: holy-smite_183
+  - first:
+      213: -768844493399868448
+    second: holy-smite_184
+  - first:
+      213: 493836845769641771
+    second: holy-smite_185
+  - first:
+      213: 863977932067450974
+    second: holy-smite_186
+  - first:
+      213: -6306378453389466090
+    second: holy-smite_187
+  - first:
+      213: -7377350120698139537
+    second: holy-smite_188
+  - first:
+      213: -5667313626512293690
+    second: holy-smite_189
+  - first:
+      213: -3510343025231545976
+    second: holy-smite_190
+  - first:
+      213: -2022598934413119512
+    second: holy-smite_191
+  - first:
+      213: 1883504853547611364
+    second: holy-smite_192
+  - first:
+      213: 7464925354300406405
+    second: holy-smite_193
+  - first:
+      213: -3828983977141201172
+    second: holy-smite_194
+  - first:
+      213: 4569196915055646179
+    second: holy-smite_195
+  - first:
+      213: -4357996021021052465
+    second: holy-smite_196
+  - first:
+      213: -6750223374148261930
+    second: holy-smite_197
+  - first:
+      213: -7021455133644226285
+    second: holy-smite_198
+  - first:
+      213: -3450495733808243837
+    second: holy-smite_199
+  - first:
+      213: 1916316760898269539
+    second: holy-smite_200
+  - first:
+      213: 9172942682809436910
+    second: holy-smite_201
+  - first:
+      213: 2188762770066448198
+    second: holy-smite_202
+  - first:
+      213: 7357496456437107495
+    second: holy-smite_203
+  - first:
+      213: -9060111947801254811
+    second: holy-smite_204
+  - first:
+      213: -8239460476903752884
+    second: holy-smite_205
+  - first:
+      213: 3648776980737755099
+    second: holy-smite_206
+  - first:
+      213: 3210764190735409104
+    second: holy-smite_207
+  - first:
+      213: 2458128646538763283
+    second: holy-smite_208
+  - first:
+      213: -4462821897678345721
+    second: holy-smite_209
+  - first:
+      213: 3354015565034475141
+    second: holy-smite_210
+  - first:
+      213: -1867863488642644939
+    second: holy-smite_211
+  - first:
+      213: -3977669811068066503
+    second: holy-smite_212
+  - first:
+      213: 6311013885242679557
+    second: holy-smite_213
+  - first:
+      213: -4077689930760812023
+    second: holy-smite_214
+  - first:
+      213: 8512832656282664358
+    second: holy-smite_215
+  - first:
+      213: 9049490635501762361
+    second: holy-smite_216
+  - first:
+      213: -7817045337914697452
+    second: holy-smite_217
+  - first:
+      213: 8980768107862680737
+    second: holy-smite_218
+  - first:
+      213: 3276023079370475770
+    second: holy-smite_219
+  - first:
+      213: 2492992025340697314
+    second: holy-smite_220
+  - first:
+      213: -7806261996364019102
+    second: holy-smite_221
+  - first:
+      213: 6261304760538348071
+    second: holy-smite_222
+  - first:
+      213: 8064412365319273264
+    second: holy-smite_223
+  - first:
+      213: -4737700631902189713
+    second: holy-smite_224
+  - first:
+      213: 6413907013194540216
+    second: holy-smite_225
+  - first:
+      213: 2944778608077135669
+    second: holy-smite_226
+  - first:
+      213: -9214448818767822349
+    second: holy-smite_227
+  - first:
+      213: -5071046426984466797
+    second: holy-smite_228
+  - first:
+      213: 3723870397498064640
+    second: holy-smite_229
+  - first:
+      213: -8132105333567526438
+    second: holy-smite_230
+  - first:
+      213: 1313742475627006453
+    second: holy-smite_231
+  - first:
+      213: -446114194258862561
+    second: holy-smite_232
+  - first:
+      213: -1103595655415064975
+    second: holy-smite_233
+  - first:
+      213: 8338270424581681528
+    second: holy-smite_234
+  - first:
+      213: -6133814556976627971
+    second: holy-smite_235
+  - first:
+      213: 6291488870599857507
+    second: holy-smite_236
+  - first:
+      213: -6289008582068011971
+    second: holy-smite_237
+  - first:
+      213: -2265545275082764009
+    second: holy-smite_238
+  - first:
+      213: 8072977720805836330
+    second: holy-smite_239
+  - first:
+      213: -1086452304575184501
+    second: holy-smite_240
+  - first:
+      213: -5912473224318907443
+    second: holy-smite_241
+  - first:
+      213: -2232929557198275668
+    second: holy-smite_242
+  - first:
+      213: -507999530735674043
+    second: holy-smite_243
+  - first:
+      213: 685248041701800489
+    second: holy-smite_244
+  - first:
+      213: 5442610611385924339
+    second: holy-smite_245
+  - first:
+      213: 7458814359516336034
+    second: holy-smite_246
+  - first:
+      213: -7130948728436076125
+    second: holy-smite_247
+  - first:
+      213: 3249518434801049702
+    second: holy-smite_248
+  - first:
+      213: -1322992859468709914
+    second: holy-smite_249
+  - first:
+      213: -8935106625285723928
+    second: holy-smite_250
+  - first:
+      213: -9066815129814739853
+    second: holy-smite_251
+  - first:
+      213: -1594706498929327966
+    second: holy-smite_252
+  - first:
+      213: -7540287053525776013
+    second: holy-smite_253
+  - first:
+      213: -4717485135581478377
+    second: holy-smite_254
+  - first:
+      213: -1033663997183051185
+    second: holy-smite_255
+  - first:
+      213: 8964038292100446655
+    second: holy-smite_256
+  - first:
+      213: 5672997934534134032
+    second: holy-smite_257
+  - first:
+      213: -5069197925435409636
+    second: holy-smite_258
+  - first:
+      213: -3442960532211250333
+    second: holy-smite_259
+  - first:
+      213: 3063063206478960981
+    second: holy-smite_260
+  - first:
+      213: -8963200429139017844
+    second: holy-smite_261
+  - first:
+      213: -6261736804077592169
+    second: holy-smite_262
+  - first:
+      213: -7110049628798145796
+    second: holy-smite_263
+  - first:
+      213: -1986465801814537226
+    second: holy-smite_264
+  - first:
+      213: -5049462472915325620
+    second: holy-smite_265
+  - first:
+      213: 8503720744277403599
+    second: holy-smite_266
+  - first:
+      213: -5733778981278218114
+    second: holy-smite_267
+  - first:
+      213: -5654456729636675859
+    second: holy-smite_268
+  - first:
+      213: 1621228247369502861
+    second: holy-smite_269
+  - first:
+      213: 324606233315846297
+    second: holy-smite_270
+  - first:
+      213: -8309711343618248204
+    second: holy-smite_271
+  - first:
+      213: 4619045417199958735
+    second: holy-smite_272
+  - first:
+      213: 5979555865768785824
+    second: holy-smite_273
+  - first:
+      213: -2017119930660119628
+    second: holy-smite_274
+  - first:
+      213: 68306468974714324
+    second: holy-smite_275
+  - first:
+      213: 1092001109472093171
+    second: holy-smite_276
+  - first:
+      213: -9179821142593219629
+    second: holy-smite_277
+  - first:
+      213: -1808544398741908696
+    second: holy-smite_278
+  - first:
+      213: 4013207858731211625
+    second: holy-smite_279
+  - first:
+      213: -9057618237875817869
+    second: holy-smite_280
+  - first:
+      213: 6001784645742054063
+    second: holy-smite_281
+  - first:
+      213: -276350663762049641
+    second: holy-smite_282
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: holy-smite_0
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1820
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd1ce2ba95e0c7b0800000000000000
+      internalID: -5205908716650750477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_1
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1820
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c521284a516e732c0800000000000000
+      internalID: -4451836726003756452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_2
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1820
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c73572c8015f110800000000000000
+      internalID: 1293958662080134281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_3
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1820
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6f4197e7a33cb10800000000000000
+      internalID: 2000506974354339498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_4
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1820
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83f4ba1e75724e40800000000000000
+      internalID: 5639198867895677836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_5
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1820
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bdc0bddcc8ea6e0800000000000000
+      internalID: -1824365983267235070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_6
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1820
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1b2cf23eddaf940800000000000000
+      internalID: 5330817076775006716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1638
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d70998073a37cc0800000000000000
+      internalID: -3714445563910914814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_8
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1638
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255af1e603048a790800000000000000
+      internalID: -7518689001144867502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_9
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1638
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76839c78913e2fb0800000000000000
+      internalID: -4670741232541792643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_10
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1638
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5ee63f0f5bb8390800000000000000
+      internalID: -7814952681890454112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_11
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1638
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccebf62dcc196ce0800000000000000
+      internalID: -1411565340756022076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_12
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1638
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b287f5cd70fe80c0800000000000000
+      internalID: -4571452148751564104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_13
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1638
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c070f6888b3e1f0800000000000000
+      internalID: -1016766194737804200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_14
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1638
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338ccd1a236ac5270800000000000000
+      internalID: 8240644154575341619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1456
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6219d2d878a012d0800000000000000
+      internalID: -3309960489230331286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_16
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1456
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684db9cc1df911740800000000000000
+      internalID: 5121049974726710406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_17
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1456
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfeed6eda8852c30800000000000000
+      internalID: 4334020496898060250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_18
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1456
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91141d899a19d0a0800000000000000
+      internalID: -6856419710895648358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_19
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1456
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e27d2b7ccfd87e0800000000000000
+      internalID: -1761473944602857890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_20
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1456
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1684c6d7f7c410390800000000000000
+      internalID: -7853912164708628383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_21
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1456
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb513e04c90508f0800000000000000
+      internalID: -575042639763514394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_22
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1456
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329b7ed9e623c64f0800000000000000
+      internalID: -834236380293383901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1274
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa701c575a6b2fa0800000000000000
+      internalID: -5824444769634321757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_24
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1274
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042b94d45230504b0800000000000000
+      internalID: -5474966313253621184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_25
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1274
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b25d40bf70f227c0800000000000000
+      internalID: -4097448279744359751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_26
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1274
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42bcbb6b4551e460800000000000000
+      internalID: 7269185055971127884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_27
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1274
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab59cb4e3e049440800000000000000
+      internalID: 4941590351854525354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_28
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1274
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c38380a4aa9b2780800000000000000
+      internalID: -8706695422732434495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_29
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1274
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ef667a3fada94e0800000000000000
+      internalID: -1974024746628088254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_30
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1274
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaaaf8182cf90a960800000000000000
+      internalID: 7611259028002286250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1092
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f584d08c2f230d640800000000000000
+      internalID: 5102634396130560095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_32
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1092
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae80005944b0d7350800000000000000
+      internalID: 6015977066422339818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_33
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1092
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4574a7d4e54e660800000000000000
+      internalID: 7414154573415666851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_34
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1092
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5eab3375fcd85e10800000000000000
+      internalID: 2186740565846765149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_35
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1092
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d24fdd4332d4770800000000000000
+      internalID: 8596565973689183511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_36
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1092
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5d6a2099e80fc80800000000000000
+      internalID: -8290970126163454467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_37
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1092
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934e554832cf2b230800000000000000
+      internalID: 3653259477225169977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_38
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1092
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f1752e4f515a270800000000000000
+      internalID: 8261033232994606867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 910
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d271b896f884710800000000000000
+      internalID: 1677748544663399753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_40
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 910
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f34725bee6923f30800000000000000
+      internalID: 4553868125210625009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_41
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 910
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46d838806f75b580800000000000000
+      internalID: -8811997043301493173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_42
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 910
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4475b5af364b24d90800000000000000
+      internalID: -7114926119796910268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_43
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 910
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21c19572492341c0800000000000000
+      internalID: -4520724235532779217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_44
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 910
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2149da3fc8976af60800000000000000
+      internalID: 8045251430634591250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_45
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 910
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9787f465ad9988010800000000000000
+      internalID: 1191371264469465209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_46
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 910
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3788736a8ceaa10800000000000000
+      internalID: 1922694707155596245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 728
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b249caf8a31b038e0800000000000000
+      internalID: -1715676592951487445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_48
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 728
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c2e73f66527d9a0800000000000000
+      internalID: -6208452437204915074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_49
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 728
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fc59913c017bda0800000000000000
+      internalID: -5929251954276053191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_50
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 728
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab380d9427eae7b50800000000000000
+      internalID: 6592898710404891578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_51
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 728
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc1b59694cf48010800000000000000
+      internalID: 1190353593763044605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_52
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 728
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec1a12f89793c010800000000000000
+      internalID: 1207975808218045676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_53
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 728
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f489b93c256d7d0800000000000000
+      internalID: -2894034710456414423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_54
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 728
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e16833e3ef13d10800000000000000
+      internalID: 2103742044064587308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 546
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7deeb54b4c8df40f0800000000000000
+      internalID: -1130446642095591721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_56
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 546
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336915b2f3dfccd30800000000000000
+      internalID: 4453212579314112051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_57
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 546
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9cdece2d6ceab40800000000000000
+      internalID: 5453514808012687869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_58
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 546
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08194b1904a9f5170800000000000000
+      internalID: 8169417851186483584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_59
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 546
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b87b299bca50fc0800000000000000
+      internalID: -3529224819944486015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_60
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 546
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed8df571de785da0800000000000000
+      internalID: -5955871069104665106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_61
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 546
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2e50d6daa270770800000000000000
+      internalID: 8576870939697210095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_62
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 546
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838a684f9273e9b70800000000000000
+      internalID: 8907617766321072184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 364
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d42bff9f614a98d0800000000000000
+      internalID: -2838884667422464807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_64
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 364
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b03529ffb40877b0800000000000000
+      internalID: -5226422144998231885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_65
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 364
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d459472791c71e30800000000000000
+      internalID: 4474257609759216853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_66
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 364
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1b63d5fdb3a54d0800000000000000
+      internalID: -3145135559237258808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_67
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 364
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0639eb8dbd100e020800000000000000
+      internalID: 2368895447742714720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_68
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 364
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55e54323fce19310800000000000000
+      internalID: 1410168687356667231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_69
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 364
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05b8227d4265c6c0800000000000000
+      internalID: -4123781799020546802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_70
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 364
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbc3555399be6960800000000000000
+      internalID: 7597213663863491546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 182
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9bfdaa619ece990800000000000000
+      internalID: -7355247807837521436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_72
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 182
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e0ee36f4fec0210800000000000000
+      internalID: 1300677516661231242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_73
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 182
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38396ebec49270a0800000000000000
+      internalID: -6885277264617326530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_74
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 182
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5dc395b216e0ba30800000000000000
+      internalID: 4229133018131058012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_75
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 182
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52088c26872e160a0800000000000000
+      internalID: -6889976948218888155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_76
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 182
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c879add7e13ff480800000000000000
+      internalID: -8863310669715769148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_77
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 182
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7e9050a41deca00800000000000000
+      internalID: 778789901423994870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy-smite_78
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 182
+        width: 252
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae42cc17f7251af0800000000000000
+      internalID: -426390647423742296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e021246f9ee20c14fa2cf784e35f6eca
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      holy-smite_0: -5205908716650750477
+      holy-smite_1: -4451836726003756452
+      holy-smite_10: -7814952681890454112
+      holy-smite_11: -1411565340756022076
+      holy-smite_12: -4571452148751564104
+      holy-smite_13: -1016766194737804200
+      holy-smite_14: 8240644154575341619
+      holy-smite_15: -3309960489230331286
+      holy-smite_16: 5121049974726710406
+      holy-smite_17: 4334020496898060250
+      holy-smite_18: -6856419710895648358
+      holy-smite_19: -1761473944602857890
+      holy-smite_2: 1293958662080134281
+      holy-smite_20: -7853912164708628383
+      holy-smite_21: -575042639763514394
+      holy-smite_22: -834236380293383901
+      holy-smite_23: -5824444769634321757
+      holy-smite_24: -5474966313253621184
+      holy-smite_25: -4097448279744359751
+      holy-smite_26: 7269185055971127884
+      holy-smite_27: 4941590351854525354
+      holy-smite_28: -8706695422732434495
+      holy-smite_29: -1974024746628088254
+      holy-smite_3: 2000506974354339498
+      holy-smite_30: 7611259028002286250
+      holy-smite_31: 5102634396130560095
+      holy-smite_32: 6015977066422339818
+      holy-smite_33: 7414154573415666851
+      holy-smite_34: 2186740565846765149
+      holy-smite_35: 8596565973689183511
+      holy-smite_36: -8290970126163454467
+      holy-smite_37: 3653259477225169977
+      holy-smite_38: 8261033232994606867
+      holy-smite_39: 1677748544663399753
+      holy-smite_4: 5639198867895677836
+      holy-smite_40: 4553868125210625009
+      holy-smite_41: -8811997043301493173
+      holy-smite_42: -7114926119796910268
+      holy-smite_43: -4520724235532779217
+      holy-smite_44: 8045251430634591250
+      holy-smite_45: 1191371264469465209
+      holy-smite_46: 1922694707155596245
+      holy-smite_47: -1715676592951487445
+      holy-smite_48: -6208452437204915074
+      holy-smite_49: -5929251954276053191
+      holy-smite_5: -1824365983267235070
+      holy-smite_50: 6592898710404891578
+      holy-smite_51: 1190353593763044605
+      holy-smite_52: 1207975808218045676
+      holy-smite_53: -2894034710456414423
+      holy-smite_54: 2103742044064587308
+      holy-smite_55: -1130446642095591721
+      holy-smite_56: 4453212579314112051
+      holy-smite_57: 5453514808012687869
+      holy-smite_58: 8169417851186483584
+      holy-smite_59: -3529224819944486015
+      holy-smite_6: 5330817076775006716
+      holy-smite_60: -5955871069104665106
+      holy-smite_61: 8576870939697210095
+      holy-smite_62: 8907617766321072184
+      holy-smite_63: -2838884667422464807
+      holy-smite_64: -5226422144998231885
+      holy-smite_65: 4474257609759216853
+      holy-smite_66: -3145135559237258808
+      holy-smite_67: 2368895447742714720
+      holy-smite_68: 1410168687356667231
+      holy-smite_69: -4123781799020546802
+      holy-smite_7: -3714445563910914814
+      holy-smite_70: 7597213663863491546
+      holy-smite_71: -7355247807837521436
+      holy-smite_72: 1300677516661231242
+      holy-smite_73: -6885277264617326530
+      holy-smite_74: 4229133018131058012
+      holy-smite_75: -6889976948218888155
+      holy-smite_76: -8863310669715769148
+      holy-smite_77: 778789901423994870
+      holy-smite_78: -426390647423742296
+      holy-smite_8: -7518689001144867502
+      holy-smite_9: -4670741232541792643
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

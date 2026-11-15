@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: 3127940825743732430}
   - component: {fileID: 5860523985529139781}
   - component: {fileID: 2498233671053229039}
+  - component: {fileID: 9201479126255216844}
   m_Layer: 7
   m_Name: WarriorFantas
   m_TagString: Player
@@ -36,7 +37,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 2.85, y: 1.417, z: 0}
-  m_LocalScale: {x: 1.5, y: 1.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5701117519681550426}
@@ -84,7 +85,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1832693521
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_Sprite: {fileID: 4723107735738678597, guid: ec02f513c175afb44876df1b0939d1e0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -223,6 +224,17 @@ MonoBehaviour:
   airControlMultiplier: 0.8
   jumpForce: 8
   IsBandit: 0
+  enableWallCheck: 1
+  obstacleLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  wallCheckDistance: 0.05
+  wallCheckHeightRatio: 0.9
+  debugWallCheck: 0
+  IsArcher: 0
+  archerJumpStateName: Knight_White-Jump
+  archerApexNormalizedTime: 0.48
+  archerApexVelocityThreshold: 0.5
 --- !u!114 &7065455254686719908
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -301,6 +313,45 @@ MonoBehaviour:
   spawnOffset: {x: 0, y: 2.5, z: 0}
   randomOffsetRange: 0.3
   expSpawnOffset: {x: 0, y: 1.9, z: 0}
+--- !u!114 &9201479126255216844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 409002540749169221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc9a0cdc28d201344a443565aada205d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  castKey: 107
+  cooldown: 1
+  lightningPrefab: {fileID: 5501942541895999770, guid: bb6d49a93f3864c47a6fedad442c49f8, type: 3}
+  alignBottomToGround: 1
+  groundOffsetY: -3
+  visualOffsetY: 0
+  maxLifetime: 2
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  groundRayStartHeight: 0.5
+  groundRayDistance: 30
+  damageSpriteNames:
+  - ElectricLighting1_4
+  - ElectricLighting1_5
+  lastSpriteName: ElectricLighting1_5
+  lastFrameDuration: 0.11
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 134213888
+  searchRadius: 8
+  followTarget: 0
+  emptyStrikeDistance: 3
+  damageBoxSize: {x: 1.5, y: 3}
+  damageMultiplier: 1.5
+  allowMiss: 0
+  fallbackDamage: 1
 --- !u!1001 &1610167262484577021
 PrefabInstance:
   m_ObjectHideFlags: 0

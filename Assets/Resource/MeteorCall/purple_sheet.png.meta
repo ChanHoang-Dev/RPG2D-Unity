@@ -1,0 +1,3263 @@
+fileFormatVersion: 2
+guid: fc1242192ff04444ba43cbc39dfd0180
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -708059299685090108
+    second: purple_sheet_0
+  - first:
+      213: -2446049338827537059
+    second: purple_sheet_1
+  - first:
+      213: 1040281874514965021
+    second: purple_sheet_2
+  - first:
+      213: -7863028324415615131
+    second: purple_sheet_3
+  - first:
+      213: -3731829359110306832
+    second: purple_sheet_4
+  - first:
+      213: -6211756780203604231
+    second: purple_sheet_5
+  - first:
+      213: 6990551780233463888
+    second: purple_sheet_6
+  - first:
+      213: 3103512336173930092
+    second: purple_sheet_7
+  - first:
+      213: 7307395211925964873
+    second: purple_sheet_8
+  - first:
+      213: 3495760629089126245
+    second: purple_sheet_9
+  - first:
+      213: -4654913385513840949
+    second: purple_sheet_10
+  - first:
+      213: 5399927711982551399
+    second: purple_sheet_11
+  - first:
+      213: 4370005686044472292
+    second: purple_sheet_12
+  - first:
+      213: 2619703975659983459
+    second: purple_sheet_13
+  - first:
+      213: 4422622695098161006
+    second: purple_sheet_14
+  - first:
+      213: 1768183761798314599
+    second: purple_sheet_15
+  - first:
+      213: 4503497732622911495
+    second: purple_sheet_16
+  - first:
+      213: -1788418791701792833
+    second: purple_sheet_17
+  - first:
+      213: 88510079578070734
+    second: purple_sheet_18
+  - first:
+      213: 2394777803345031903
+    second: purple_sheet_19
+  - first:
+      213: 1065609099539986618
+    second: purple_sheet_20
+  - first:
+      213: 206232127489190611
+    second: purple_sheet_21
+  - first:
+      213: -1075245697476625281
+    second: purple_sheet_22
+  - first:
+      213: 6120855604335511739
+    second: purple_sheet_23
+  - first:
+      213: 3329092926356745965
+    second: purple_sheet_24
+  - first:
+      213: 5760151284630360288
+    second: purple_sheet_25
+  - first:
+      213: -2708523481104642864
+    second: purple_sheet_26
+  - first:
+      213: -7481440488142334021
+    second: purple_sheet_27
+  - first:
+      213: 4066018481951318282
+    second: purple_sheet_28
+  - first:
+      213: 7972150881903605237
+    second: purple_sheet_29
+  - first:
+      213: 267007427961491194
+    second: purple_sheet_30
+  - first:
+      213: -2690238312581231338
+    second: purple_sheet_31
+  - first:
+      213: -807948845377669114
+    second: purple_sheet_32
+  - first:
+      213: -4857778665224814996
+    second: purple_sheet_33
+  - first:
+      213: 2514727434954159238
+    second: purple_sheet_34
+  - first:
+      213: -9083607499758245806
+    second: purple_sheet_35
+  - first:
+      213: 3666532650883431075
+    second: purple_sheet_36
+  - first:
+      213: -9107897843814055049
+    second: purple_sheet_37
+  - first:
+      213: 2281683929672806018
+    second: purple_sheet_38
+  - first:
+      213: 4149407396847764263
+    second: purple_sheet_39
+  - first:
+      213: 5905393146861941987
+    second: purple_sheet_40
+  - first:
+      213: 4147635066567112731
+    second: purple_sheet_41
+  - first:
+      213: 8828138760824739824
+    second: purple_sheet_42
+  - first:
+      213: 8717276734687703223
+    second: purple_sheet_43
+  - first:
+      213: -9179486745989292368
+    second: purple_sheet_44
+  - first:
+      213: -3983489516019053628
+    second: purple_sheet_45
+  - first:
+      213: -4894579969018519055
+    second: purple_sheet_46
+  - first:
+      213: -6121706823940314390
+    second: purple_sheet_47
+  - first:
+      213: -3953190190783729561
+    second: purple_sheet_48
+  - first:
+      213: 5355547434644502286
+    second: purple_sheet_49
+  - first:
+      213: 4302431853340343655
+    second: purple_sheet_50
+  - first:
+      213: -3343337821001351702
+    second: purple_sheet_51
+  - first:
+      213: 1588726013452082370
+    second: purple_sheet_52
+  - first:
+      213: -7645366930264404795
+    second: purple_sheet_53
+  - first:
+      213: -6451732885506892040
+    second: purple_sheet_54
+  - first:
+      213: 603025233741817551
+    second: purple_sheet_55
+  - first:
+      213: 8968555085511224976
+    second: purple_sheet_56
+  - first:
+      213: 8488804691063715289
+    second: purple_sheet_57
+  - first:
+      213: 2526591177454948437
+    second: purple_sheet_58
+  - first:
+      213: -7258789610141765980
+    second: purple_sheet_59
+  - first:
+      213: -3648672205054315345
+    second: purple_sheet_60
+  - first:
+      213: 4439716245361197586
+    second: purple_sheet_61
+  - first:
+      213: 4602261664996224392
+    second: purple_sheet_62
+  - first:
+      213: 8401625589503503479
+    second: purple_sheet_63
+  - first:
+      213: 8626038832997007974
+    second: purple_sheet_64
+  - first:
+      213: 494622682357409581
+    second: purple_sheet_65
+  - first:
+      213: 3292477040380863577
+    second: purple_sheet_66
+  - first:
+      213: -3040200119269901347
+    second: purple_sheet_67
+  - first:
+      213: -9218457881636592167
+    second: purple_sheet_68
+  - first:
+      213: 4100458014923192786
+    second: purple_sheet_69
+  - first:
+      213: -2059901980002852554
+    second: purple_sheet_70
+  - first:
+      213: -3199497543557025484
+    second: purple_sheet_71
+  - first:
+      213: -3180432623498750973
+    second: purple_sheet_72
+  - first:
+      213: 2624253539862490079
+    second: purple_sheet_73
+  - first:
+      213: 4334433060307399189
+    second: purple_sheet_74
+  - first:
+      213: 6823330040044915373
+    second: purple_sheet_75
+  - first:
+      213: 4997767133260150163
+    second: purple_sheet_76
+  - first:
+      213: 4547244369514790679
+    second: purple_sheet_77
+  - first:
+      213: -6702851610449610372
+    second: purple_sheet_78
+  - first:
+      213: -6611854373166635216
+    second: purple_sheet_79
+  - first:
+      213: 3818434584556621349
+    second: purple_sheet_80
+  - first:
+      213: 815771539123803878
+    second: purple_sheet_81
+  - first:
+      213: 1387406734855812234
+    second: purple_sheet_82
+  - first:
+      213: -8103676558967904775
+    second: purple_sheet_83
+  - first:
+      213: 4017501955521851295
+    second: purple_sheet_84
+  - first:
+      213: 3814199482093326562
+    second: purple_sheet_85
+  - first:
+      213: 4738569212366384037
+    second: purple_sheet_86
+  - first:
+      213: 5474787690665005550
+    second: purple_sheet_87
+  - first:
+      213: 8803163015469570485
+    second: purple_sheet_88
+  - first:
+      213: -6513205062272644277
+    second: purple_sheet_89
+  - first:
+      213: 8863122495803960749
+    second: purple_sheet_90
+  - first:
+      213: -8137033723060227900
+    second: purple_sheet_91
+  - first:
+      213: -6962705459766672389
+    second: purple_sheet_92
+  - first:
+      213: 4810922139528354065
+    second: purple_sheet_93
+  - first:
+      213: 1589281479103517159
+    second: purple_sheet_94
+  - first:
+      213: 4577610976960715691
+    second: purple_sheet_95
+  - first:
+      213: -8366602862345198377
+    second: purple_sheet_96
+  - first:
+      213: -9134733934175892077
+    second: purple_sheet_97
+  - first:
+      213: -2874411622303586105
+    second: purple_sheet_98
+  - first:
+      213: -8033256508108721697
+    second: purple_sheet_99
+  - first:
+      213: 3015284761091306162
+    second: purple_sheet_100
+  - first:
+      213: -9188763699552596407
+    second: purple_sheet_101
+  - first:
+      213: 303223498854562988
+    second: purple_sheet_102
+  - first:
+      213: 8001544578287248013
+    second: purple_sheet_103
+  - first:
+      213: 6411196023796559312
+    second: purple_sheet_104
+  - first:
+      213: -2208503109275401738
+    second: purple_sheet_105
+  - first:
+      213: -7443142575164195611
+    second: purple_sheet_106
+  - first:
+      213: -4686488213138805473
+    second: purple_sheet_107
+  - first:
+      213: -5267353365569329653
+    second: purple_sheet_108
+  - first:
+      213: -7864784815337071989
+    second: purple_sheet_109
+  - first:
+      213: 1742793061785420904
+    second: purple_sheet_110
+  - first:
+      213: 5795851002542038313
+    second: purple_sheet_111
+  - first:
+      213: 9003933932010005923
+    second: purple_sheet_112
+  - first:
+      213: 3919167365145086533
+    second: purple_sheet_113
+  - first:
+      213: -9037270153947215116
+    second: purple_sheet_114
+  - first:
+      213: -2860668384912799423
+    second: purple_sheet_115
+  - first:
+      213: -7406573689648160956
+    second: purple_sheet_116
+  - first:
+      213: -835889443698866501
+    second: purple_sheet_117
+  - first:
+      213: 4751265533421490804
+    second: purple_sheet_118
+  - first:
+      213: 2976156368540629278
+    second: purple_sheet_119
+  - first:
+      213: -1452627496343648445
+    second: purple_sheet_120
+  - first:
+      213: -6433833185586209421
+    second: purple_sheet_121
+  - first:
+      213: -1888928566887956821
+    second: purple_sheet_122
+  - first:
+      213: 7965016846700764744
+    second: purple_sheet_123
+  - first:
+      213: 8961900360515526805
+    second: purple_sheet_124
+  - first:
+      213: 2335433345084523059
+    second: purple_sheet_125
+  - first:
+      213: 3903552189482876644
+    second: purple_sheet_126
+  - first:
+      213: 2881699635308445408
+    second: purple_sheet_127
+  - first:
+      213: -230128703013534609
+    second: purple_sheet_128
+  - first:
+      213: -1810052891208343781
+    second: purple_sheet_129
+  - first:
+      213: 8423914829738357129
+    second: purple_sheet_130
+  - first:
+      213: 8797289752786623240
+    second: purple_sheet_131
+  - first:
+      213: 1504699600681747213
+    second: purple_sheet_132
+  - first:
+      213: -1002962000856845084
+    second: purple_sheet_133
+  - first:
+      213: 8132276759139552696
+    second: purple_sheet_134
+  - first:
+      213: -2631644513698667275
+    second: purple_sheet_135
+  - first:
+      213: 6423486229076454952
+    second: purple_sheet_136
+  - first:
+      213: 2523872201944283282
+    second: purple_sheet_137
+  - first:
+      213: 6604705215754670428
+    second: purple_sheet_138
+  - first:
+      213: 1231694525755776127
+    second: purple_sheet_139
+  - first:
+      213: -7696938841736660254
+    second: purple_sheet_140
+  - first:
+      213: -1060509798442910085
+    second: purple_sheet_141
+  - first:
+      213: -1059739213565510417
+    second: purple_sheet_142
+  - first:
+      213: -4876605255157988434
+    second: purple_sheet_143
+  - first:
+      213: -5494474502934815905
+    second: purple_sheet_144
+  - first:
+      213: 7946010756484030444
+    second: purple_sheet_145
+  - first:
+      213: -8312920458616925037
+    second: purple_sheet_146
+  - first:
+      213: 5569930806263026699
+    second: purple_sheet_147
+  - first:
+      213: 4295882874377420687
+    second: purple_sheet_148
+  - first:
+      213: 3544136202718009387
+    second: purple_sheet_149
+  - first:
+      213: -6256195322472179188
+    second: purple_sheet_150
+  - first:
+      213: 4672600914747542265
+    second: purple_sheet_151
+  - first:
+      213: 4256114755337943671
+    second: purple_sheet_152
+  - first:
+      213: 5471676110841521239
+    second: purple_sheet_153
+  - first:
+      213: -2943239324866239891
+    second: purple_sheet_154
+  - first:
+      213: 3522618182943197266
+    second: purple_sheet_155
+  - first:
+      213: 7760514676448247613
+    second: purple_sheet_156
+  - first:
+      213: 227490219234532851
+    second: purple_sheet_157
+  - first:
+      213: 1695772321643624956
+    second: purple_sheet_158
+  - first:
+      213: 1920960262040925953
+    second: purple_sheet_159
+  - first:
+      213: 5082299973467979290
+    second: purple_sheet_160
+  - first:
+      213: -4346213843166309395
+    second: purple_sheet_161
+  - first:
+      213: -8743234500160912258
+    second: purple_sheet_162
+  - first:
+      213: 4086885944031899361
+    second: purple_sheet_163
+  - first:
+      213: -6002876561251228641
+    second: purple_sheet_164
+  - first:
+      213: -5355842420963867768
+    second: purple_sheet_165
+  - first:
+      213: 8883487687199698205
+    second: purple_sheet_166
+  - first:
+      213: 2896232236125925968
+    second: purple_sheet_167
+  - first:
+      213: 1551366585430070775
+    second: purple_sheet_168
+  - first:
+      213: -6362298828922631241
+    second: purple_sheet_169
+  - first:
+      213: -5397121791349159595
+    second: purple_sheet_170
+  - first:
+      213: -648097325554457026
+    second: purple_sheet_171
+  - first:
+      213: -7882995425188793109
+    second: purple_sheet_172
+  - first:
+      213: 5013583930235651979
+    second: purple_sheet_173
+  - first:
+      213: -146163470951318961
+    second: purple_sheet_174
+  - first:
+      213: 527078844691055706
+    second: purple_sheet_175
+  - first:
+      213: -8265659025585951939
+    second: purple_sheet_176
+  - first:
+      213: -908250926852889782
+    second: purple_sheet_177
+  - first:
+      213: 4214084247323446155
+    second: purple_sheet_178
+  - first:
+      213: 4743350282674907159
+    second: purple_sheet_179
+  - first:
+      213: 7587584069871136991
+    second: purple_sheet_180
+  - first:
+      213: 7156609730474780507
+    second: purple_sheet_181
+  - first:
+      213: -8985532030584513110
+    second: purple_sheet_182
+  - first:
+      213: -8029800578657457451
+    second: purple_sheet_183
+  - first:
+      213: 966009638337923119
+    second: purple_sheet_184
+  - first:
+      213: -4020939871269776012
+    second: purple_sheet_185
+  - first:
+      213: -1267002672991021307
+    second: purple_sheet_186
+  - first:
+      213: 2785160213207018061
+    second: purple_sheet_187
+  - first:
+      213: 6642707129408017298
+    second: purple_sheet_188
+  - first:
+      213: 5498861577799126913
+    second: purple_sheet_189
+  - first:
+      213: 3224472600550287820
+    second: purple_sheet_190
+  - first:
+      213: -5443316794258982547
+    second: purple_sheet_191
+  - first:
+      213: -1698897333133619172
+    second: purple_sheet_192
+  - first:
+      213: 5088059201497148972
+    second: purple_sheet_193
+  - first:
+      213: 1242864302979044714
+    second: purple_sheet_194
+  - first:
+      213: 3981039844266141472
+    second: purple_sheet_195
+  - first:
+      213: 6466307063985879808
+    second: purple_sheet_196
+  - first:
+      213: -7602836526451251272
+    second: purple_sheet_197
+  - first:
+      213: 7448547660654544448
+    second: purple_sheet_198
+  - first:
+      213: -5888640427585070354
+    second: purple_sheet_199
+  - first:
+      213: -6343019567152883608
+    second: purple_sheet_200
+  - first:
+      213: -8221905660131785906
+    second: purple_sheet_201
+  - first:
+      213: 2602075745091378796
+    second: purple_sheet_202
+  - first:
+      213: 3565358011994802211
+    second: purple_sheet_203
+  - first:
+      213: 5658171235748697337
+    second: purple_sheet_204
+  - first:
+      213: -1835347513055686999
+    second: purple_sheet_205
+  - first:
+      213: -1572115664047438296
+    second: purple_sheet_206
+  - first:
+      213: -858264601567869336
+    second: purple_sheet_207
+  - first:
+      213: -1293247507005012982
+    second: purple_sheet_208
+  - first:
+      213: 490477186603079251
+    second: purple_sheet_209
+  - first:
+      213: -715156895173723014
+    second: purple_sheet_210
+  - first:
+      213: 158736768067517022
+    second: purple_sheet_211
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: purple_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccbb5281d77c26f0800000000000000
+      internalID: -708059299685090108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d550b180613ed0ed0800000000000000
+      internalID: -2446049338827537059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12fdbc6ad2df6e00800000000000000
+      internalID: 1040281874514965021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f4f582669e0e290800000000000000
+      internalID: -7863028324415615131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f34bdf48f0e53cc0800000000000000
+      internalID: -3731829359110306832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f607d4ae186bc9a0800000000000000
+      internalID: -6211756780203604231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0584acc7ecd630160800000000000000
+      internalID: 6990551780233463888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6690b1d604e11b20800000000000000
+      internalID: 3103512336173930092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948cc30aa35196560800000000000000
+      internalID: 7307395211925964873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56747a455cf638030800000000000000
+      internalID: 3495760629089126245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce8c3c40fc666fb0800000000000000
+      internalID: -4654913385513840949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1752
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761028dd4a560fa40800000000000000
+      internalID: 5399927711982551399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e33e17a40165ac30800000000000000
+      internalID: 4370005686044472292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36254e5d2ee0b5420800000000000000
+      internalID: 2619703975659983459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6718ecb8ef406d30800000000000000
+      internalID: 4422622695098161006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a3a9b53c9d98810800000000000000
+      internalID: 1768183761798314599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70804c7c353af7e30800000000000000
+      internalID: 4503497732622911495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb73bfa95924e27e0800000000000000
+      internalID: -1788418791701792833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eceda4cc2737a3100800000000000000
+      internalID: 88510079578070734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2fe5c59b5fb3120800000000000000
+      internalID: 2394777803345031903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8318784ddc9ce00800000000000000
+      internalID: 1065609099539986618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da244cf60facd200800000000000000
+      internalID: 206232127489190611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c73ab2cb5f311f0800000000000000
+      internalID: -1075245697476625281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1533
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb880e11eb5a1f450800000000000000
+      internalID: 6120855604335511739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee62c3d060533e20800000000000000
+      internalID: 3329092926356745965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e017e4231b20ff40800000000000000
+      internalID: 5760151284630360288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc04fa8e34696ad0800000000000000
+      internalID: -2708523481104642864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb71d00b3859c2890800000000000000
+      internalID: -7481440488142334021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01a1e244466d6830800000000000000
+      internalID: 4066018481951318282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f57ea32df4c2ae60800000000000000
+      internalID: 7972150881903605237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe090057d994b300800000000000000
+      internalID: 267007427961491194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d0379128a5aaad0800000000000000
+      internalID: -2690238312581231338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608b39a4ec699c4f0800000000000000
+      internalID: -807948845377669114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ebdc5aa04b59cb0800000000000000
+      internalID: -4857778665224814996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6843f5b474b16e220800000000000000
+      internalID: 2514727434954159238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1314
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258e5d12b1b80f180800000000000000
+      internalID: -9083607499758245806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa3745150422e230800000000000000
+      internalID: 3666532650883431075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773cae0ba2f3a9180800000000000000
+      internalID: -9107897843814055049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e6dd5f17b2aaf10800000000000000
+      internalID: 2281683929672806018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7234d7dfa08a59930800000000000000
+      internalID: 4149407396847764263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e47bb967cb24f150800000000000000
+      internalID: 5905393146861941987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18bfa03e1c5f8930800000000000000
+      internalID: 4147635066567112731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7d0d2fd69d38a70800000000000000
+      internalID: 8828138760824739824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b076db010df9f870800000000000000
+      internalID: 8717276734687703223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bed6e48079eb9080800000000000000
+      internalID: -9179486745989292368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb013ff36dc7b8c0800000000000000
+      internalID: -3983489516019053628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1a8e56375f21cb0800000000000000
+      internalID: -4894579969018519055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1095
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeae3fbe3145b0ba0800000000000000
+      internalID: -6121706823940314390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760f6c467727329c0800000000000000
+      internalID: -3953190190783729561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e077db3540ab25a40800000000000000
+      internalID: 5355547434644502286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d3da0b9fe45bb30800000000000000
+      internalID: 4302431853340343655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedf51f27f31a91d0800000000000000
+      internalID: -3343337821001351702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccdb3d44e94c0610800000000000000
+      internalID: 1588726013452082370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc4218a84336e590800000000000000
+      internalID: -7645366930264404795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fed7a59f17d676a0800000000000000
+      internalID: -6451732885506892040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc627cf41406e5800800000000000000
+      internalID: 603025233741817551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e6b643555b67c70800000000000000
+      internalID: 8968555085511224976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5b58214ea4ec570800000000000000
+      internalID: 8488804691063715289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55096d81a41401320800000000000000
+      internalID: 2526591177454948437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 876
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae243cee49934b90800000000000000
+      internalID: -7258789610141765980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa475e306ff4d5dc0800000000000000
+      internalID: -3648672205054315345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212094c076a0d9d30800000000000000
+      internalID: 4439716245361197586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d6f79b9948edf30800000000000000
+      internalID: 4602261664996224392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c203eb5f1989470800000000000000
+      internalID: 8401625589503503479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662038bad98d5b770800000000000000
+      internalID: 8626038832997007974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27a3cf75b04dd600800000000000000
+      internalID: 494622682357409581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954e7078c6a31bd20800000000000000
+      internalID: 3292477040380863577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb31d4691a0fc5d0800000000000000
+      internalID: -3040200119269901347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5a62ce565711080800000000000000
+      internalID: -9218457881636592167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d976e3e6d0c7e830800000000000000
+      internalID: 4100458014923192786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6316ec12012c963e0800000000000000
+      internalID: -2059901980002852554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 657
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4317c809fe91993d0800000000000000
+      internalID: -3199497543557025484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3041b4c2165dcd3d0800000000000000
+      internalID: -3180432623498750973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdba01cc0b83b6420800000000000000
+      internalID: 2624253539862490079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512f45e47eff62c30800000000000000
+      internalID: 4334433060307399189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa0126158651be50800000000000000
+      internalID: 6823330040044915373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395f7187ab2ab5540800000000000000
+      internalID: 4997767133260150163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ff2d769ae0b1f30800000000000000
+      internalID: 4547244369514790679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79fef839ffaaf2a0800000000000000
+      internalID: -6702851610449610372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0372acc8a79fd34a0800000000000000
+      internalID: -6611854373166635216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e4092160ecdf430800000000000000
+      internalID: 3818434584556621349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6195784e3325b00800000000000000
+      internalID: 815771539123803878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84b016131f014310800000000000000
+      internalID: 1387406734855812234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 438
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5ee00da15f98f80800000000000000
+      internalID: -8103676558967904775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f215f2eb801c730800000000000000
+      internalID: 4017501955521851295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0d6a07832cee430800000000000000
+      internalID: 3814199482093326562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab63b6b797c2c140800000000000000
+      internalID: 4738569212366384037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1d4c2e56a5afb40800000000000000
+      internalID: 5474787690665005550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b99be41f1e1b2a70800000000000000
+      internalID: 8803163015469570485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b86f911827c95a0800000000000000
+      internalID: -6513205062272644277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad2b2b73f2200b70800000000000000
+      internalID: 8863122495803960749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0fe93d0f2731f80800000000000000
+      internalID: -8137033723060227900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf34fea36408f5f90800000000000000
+      internalID: -6962705459766672389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11956a05234d3c240800000000000000
+      internalID: 4810922139528354065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1921ab5134e0610800000000000000
+      internalID: 1589281479103517159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 219
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab1ca92ee0f68f30800000000000000
+      internalID: 4577610976960715691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4e52d560bd3eb80800000000000000
+      internalID: -8366602862345198377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_97
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d4dbf72e7ea3180800000000000000
+      internalID: -9134733934175892077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_98
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8275adbd90c18d0800000000000000
+      internalID: -2874411622303586105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_99
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1b59494c3248090800000000000000
+      internalID: -8033256508108721697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_100
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2fe79b38178d920800000000000000
+      internalID: 3015284761091306162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_101
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ec9237914fa7080800000000000000
+      internalID: -9188763699552596407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_102
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacf6c86a24453400800000000000000
+      internalID: 303223498854562988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_103
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82a34366623b0f60800000000000000
+      internalID: 8001544578287248013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_104
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd6acfc0d429f850800000000000000
+      internalID: 6411196023796559312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_105
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f14b4e8f12d951e0800000000000000
+      internalID: -2208503109275401738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_106
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec70ca6345a4b890800000000000000
+      internalID: -7443142575164195611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_sheet_107
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 0
+        width: 138
+        height: 219
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d6ecbdccf36feb0800000000000000
+      internalID: -4686488213138805473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ed53f1ec8459bff439741ea9d1a68aea
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      purple_sheet_0: -708059299685090108
+      purple_sheet_1: -2446049338827537059
+      purple_sheet_10: -4654913385513840949
+      purple_sheet_100: 3015284761091306162
+      purple_sheet_101: -9188763699552596407
+      purple_sheet_102: 303223498854562988
+      purple_sheet_103: 8001544578287248013
+      purple_sheet_104: 6411196023796559312
+      purple_sheet_105: -2208503109275401738
+      purple_sheet_106: -7443142575164195611
+      purple_sheet_107: -4686488213138805473
+      purple_sheet_11: 5399927711982551399
+      purple_sheet_12: 4370005686044472292
+      purple_sheet_13: 2619703975659983459
+      purple_sheet_14: 4422622695098161006
+      purple_sheet_15: 1768183761798314599
+      purple_sheet_16: 4503497732622911495
+      purple_sheet_17: -1788418791701792833
+      purple_sheet_18: 88510079578070734
+      purple_sheet_19: 2394777803345031903
+      purple_sheet_2: 1040281874514965021
+      purple_sheet_20: 1065609099539986618
+      purple_sheet_21: 206232127489190611
+      purple_sheet_22: -1075245697476625281
+      purple_sheet_23: 6120855604335511739
+      purple_sheet_24: 3329092926356745965
+      purple_sheet_25: 5760151284630360288
+      purple_sheet_26: -2708523481104642864
+      purple_sheet_27: -7481440488142334021
+      purple_sheet_28: 4066018481951318282
+      purple_sheet_29: 7972150881903605237
+      purple_sheet_3: -7863028324415615131
+      purple_sheet_30: 267007427961491194
+      purple_sheet_31: -2690238312581231338
+      purple_sheet_32: -807948845377669114
+      purple_sheet_33: -4857778665224814996
+      purple_sheet_34: 2514727434954159238
+      purple_sheet_35: -9083607499758245806
+      purple_sheet_36: 3666532650883431075
+      purple_sheet_37: -9107897843814055049
+      purple_sheet_38: 2281683929672806018
+      purple_sheet_39: 4149407396847764263
+      purple_sheet_4: -3731829359110306832
+      purple_sheet_40: 5905393146861941987
+      purple_sheet_41: 4147635066567112731
+      purple_sheet_42: 8828138760824739824
+      purple_sheet_43: 8717276734687703223
+      purple_sheet_44: -9179486745989292368
+      purple_sheet_45: -3983489516019053628
+      purple_sheet_46: -4894579969018519055
+      purple_sheet_47: -6121706823940314390
+      purple_sheet_48: -3953190190783729561
+      purple_sheet_49: 5355547434644502286
+      purple_sheet_5: -6211756780203604231
+      purple_sheet_50: 4302431853340343655
+      purple_sheet_51: -3343337821001351702
+      purple_sheet_52: 1588726013452082370
+      purple_sheet_53: -7645366930264404795
+      purple_sheet_54: -6451732885506892040
+      purple_sheet_55: 603025233741817551
+      purple_sheet_56: 8968555085511224976
+      purple_sheet_57: 8488804691063715289
+      purple_sheet_58: 2526591177454948437
+      purple_sheet_59: -7258789610141765980
+      purple_sheet_6: 6990551780233463888
+      purple_sheet_60: -3648672205054315345
+      purple_sheet_61: 4439716245361197586
+      purple_sheet_62: 4602261664996224392
+      purple_sheet_63: 8401625589503503479
+      purple_sheet_64: 8626038832997007974
+      purple_sheet_65: 494622682357409581
+      purple_sheet_66: 3292477040380863577
+      purple_sheet_67: -3040200119269901347
+      purple_sheet_68: -9218457881636592167
+      purple_sheet_69: 4100458014923192786
+      purple_sheet_7: 3103512336173930092
+      purple_sheet_70: -2059901980002852554
+      purple_sheet_71: -3199497543557025484
+      purple_sheet_72: -3180432623498750973
+      purple_sheet_73: 2624253539862490079
+      purple_sheet_74: 4334433060307399189
+      purple_sheet_75: 6823330040044915373
+      purple_sheet_76: 4997767133260150163
+      purple_sheet_77: 4547244369514790679
+      purple_sheet_78: -6702851610449610372
+      purple_sheet_79: -6611854373166635216
+      purple_sheet_8: 7307395211925964873
+      purple_sheet_80: 3818434584556621349
+      purple_sheet_81: 815771539123803878
+      purple_sheet_82: 1387406734855812234
+      purple_sheet_83: -8103676558967904775
+      purple_sheet_84: 4017501955521851295
+      purple_sheet_85: 3814199482093326562
+      purple_sheet_86: 4738569212366384037
+      purple_sheet_87: 5474787690665005550
+      purple_sheet_88: 8803163015469570485
+      purple_sheet_89: -6513205062272644277
+      purple_sheet_9: 3495760629089126245
+      purple_sheet_90: 8863122495803960749
+      purple_sheet_91: -8137033723060227900
+      purple_sheet_92: -6962705459766672389
+      purple_sheet_93: 4810922139528354065
+      purple_sheet_94: 1589281479103517159
+      purple_sheet_95: 4577610976960715691
+      purple_sheet_96: -8366602862345198377
+      purple_sheet_97: -9134733934175892077
+      purple_sheet_98: -2874411622303586105
+      purple_sheet_99: -8033256508108721697
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
