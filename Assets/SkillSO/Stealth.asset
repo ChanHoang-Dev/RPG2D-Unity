@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d5d230ab4dbc964cb37bead3c10a79e, type: 3}
+  m_Name: Stealth
+  m_EditorClassIdentifier: 
+  skillId: Stealth
+  skillName: "T\xE0ng H\xECnh"
+  icon: {fileID: -5814383501048925028, guid: 9483831fd4de4c74daa1b9f33885c2c5, type: 3}
+  skillType: "K\u1EF9 n\u0103ng ch\u1EE7 \u0111\u1ED9ng"
+  damageType: "V\u1EADt l\xFD"
+  damageMultiplier: 0
+  cooldown: 10
+  duration: 10
+  extraStats: []
+  levels:
+  - title: "C\u1EA5p I"
+    description: "Nh\xE2n v\u1EADt t\xE0ng h\xECnh v\xE0 m\u1EDD \u0111i trong th\u1EDDi
+      gian hi\u1EC7u l\u1EF1c."
+    damageBonus: 0
+    upgradeCost: 1
+  - title: "C\u1EA5p II"
+    description: "(S\u1EEDa m\xF4 t\u1EA3 c\u1EA5p n\xE2ng c\u1EA5p)"
+    damageBonus: 0.1
+    upgradeCost: 2
+  - title: "C\u1EA5p III"
+    description: "(S\u1EEDa m\xF4 t\u1EA3 c\u1EA5p n\xE2ng c\u1EA5p)"
+    damageBonus: 0.1
+    upgradeCost: 3

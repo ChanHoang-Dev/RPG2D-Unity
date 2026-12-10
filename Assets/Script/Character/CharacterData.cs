@@ -23,6 +23,10 @@ public class CharacterData : ScriptableObject
     [Header("Stats")]
     [Tooltip("Chỉ số gốc (min/max) CỦA RIÊNG nhân vật này. Mỗi nhân vật có thể chỉnh khác nhau tùy độ mạnh/yếu.")]
     public PlayerStatsSO statsSO;
+    [Header("Skill")]
+    [Tooltip("Chiêu thức của nhân vật (để trống nếu chưa có).")]
+    public SkillData[] skills;
+    [Tooltip("Cấp hiện tại của chiêu (0 = chưa học). Được load/save từ file save.")]
     private void OnEnable()
     {
         Setup();

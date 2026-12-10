@@ -23,6 +23,7 @@ public class Health : MonoBehaviour
     private EnemyProperties cachedEnemyProps;
     private FlyingEnemyProperties cachedFlyingEnemy;
 
+    private EnemyCoinDrop coinDrop;
     // NEW: bắn khi nhận damage để UI popup số lên màn hình biết crit/miss
     public System.Action<DamageResult> OnDamageTaken;
 
@@ -49,6 +50,7 @@ public class Health : MonoBehaviour
 
         cachedEnemyProps = GetComponent<EnemyProperties>();
         cachedFlyingEnemy = GetComponent<FlyingEnemyProperties>();
+        coinDrop = GetComponent<EnemyCoinDrop>();
     }
 #if UNITY_EDITOR
     private void OnValidate()
@@ -125,7 +127,8 @@ public class Health : MonoBehaviour
             if (counted && gainedExp > 0)
                 OnKilled?.Invoke(gainedExp);
         }
-
+        // Rơi coin khi quái chết (nếu có gắn EnemyCoinDrop)
+        if (coinDrop != null) coinDrop.DropCoins();
         if (animator != null)
         {
             animator.SetBool(IS_DEAD_BOOL, true);

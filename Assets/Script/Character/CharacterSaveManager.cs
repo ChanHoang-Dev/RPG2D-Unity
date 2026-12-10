@@ -8,6 +8,7 @@ public class CharacterSaveData
     public string characterId;
     public bool isUnlocked;
     public int totalExp; // level is derived from this
+    public int skillLevel; 
 }
 
 [System.Serializable]

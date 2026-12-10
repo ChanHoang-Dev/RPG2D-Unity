@@ -22,11 +22,7 @@ MonoBehaviour:
   attackCount: 2
   powerRating: 5
   playerStatsRuntime:
-    hpLevel: 0
-    atkLevel: 0
-    defLevel: 0
-    critLevel: 0
-    armorPenLevel: 0
-    trueDamageLevel: 0
-    dmgReduceLevel: 0
+    totalExp: 0
   statsSO: {fileID: 11400000, guid: f9ec6676419f14e4d8c6a63d56206f99, type: 2}
+  skills:
+  - {fileID: 11400000, guid: f43ffcf81a0a9be46872902eba5c0283, type: 2}

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   characterId: 11
   characterName: Archer
-  level: 6
+  level: 2
   isUnlocked: 1
   animatorController: {fileID: 22100000, guid: bc0c66467bbd8694cae69413add62999, type: 2}
   thumbnail: {fileID: -4454390676710434392, guid: 0cff5e31948149346891e7aa8bcc0261, type: 3}
@@ -24,3 +24,5 @@ MonoBehaviour:
   playerStatsRuntime:
     totalExp: 2000
   statsSO: {fileID: 11400000, guid: 8689a09eb33351443b06f7734faa8566, type: 2}
+  skills:
+  - {fileID: 11400000, guid: 1759a337d4ee50049ad752742e671e78, type: 2}

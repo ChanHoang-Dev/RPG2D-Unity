@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d5d230ab4dbc964cb37bead3c10a79e, type: 3}
+  m_Name: FireRing
+  m_EditorClassIdentifier: 
+  skillId: FireRing
+  skillName: "V\xF2ng L\u1EEDa"
+  icon: {fileID: -8468267389152587288, guid: 22c37eeb3185bcf4ea0fa2d2e38cd67d, type: 3}
+  skillType: "K\u1EF9 n\u0103ng b\u1ECB \u0111\u1ED9ng"
+  damageType: "V\u1EADt l\xFD"
+  damageMultiplier: 1
+  cooldown: 0
+  duration: 0
+  extraStats:
+  - label: "G\xE2y s\xE1t th\u01B0\u01A1ng m\u1ED7i"
+    value: "3 gi\xE2y"
+  levels:
+  - title: "C\u1EA5p I"
+    description: "T\u1EA1o v\xF2ng l\u1EEDa quanh nh\xE2n v\u1EADt, k\u1EBB \u0111\u1ECBch
+      \u0111\u1EE9ng trong v\xF2ng l\u1EEDa s\u1EBD nh\u1EADn s\xE1t th\u01B0\u01A1ng
+      \u0111\u1ECBnh k\u1EF3."
+    damageBonus: 0
+    upgradeCost: 1
+  - title: "C\u1EA5p II"
+    description: "S\xE1t th\u01B0\u01A1ng k\u1EF9 n\u0103ng +10%"
+    damageBonus: 0.1
+    upgradeCost: 2
+  - title: "C\u1EA5p III"
+    description: "S\xE1t th\u01B0\u01A1ng k\u1EF9 n\u0103ng +10%"
+    damageBonus: 0.1
+    upgradeCost: 3

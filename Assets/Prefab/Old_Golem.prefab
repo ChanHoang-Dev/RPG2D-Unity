@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 6684787446562030552}
   - component: {fileID: 1185596180942668025}
   - component: {fileID: 4701953507660298733}
+  - component: {fileID: 694224604414190026}
   m_Layer: 21
   m_Name: Old_Golem
   m_TagString: OldGolem
@@ -274,6 +275,29 @@ MonoBehaviour:
   maxJumpableHeight: 1.5
   jumpTowardHigherPlayer: 1
   playerHeightThreshold: 0.8
+--- !u!114 &694224604414190026
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2005929716633619678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5025cdedcac7214596902cfd37222ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  drops:
+  - prefab: {fileID: 3339174496962269783, guid: 9f771074d1c0dba4b8d3197c94fdaf8e, type: 3}
+    chance: 1
+    minCount: 1
+    maxCount: 30
+  - prefab: {fileID: 2651402367095301152, guid: e32df9cf59371cb439321224754e7726, type: 3}
+    chance: 0.2
+    minCount: 1
+    maxCount: 1
+  spawnOffset: {x: 0, y: 0.3}
+  spreadX: 0.3
 --- !u!1001 &4351294837904617646
 PrefabInstance:
   m_ObjectHideFlags: 0

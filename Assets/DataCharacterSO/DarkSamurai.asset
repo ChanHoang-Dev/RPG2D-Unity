@@ -24,3 +24,5 @@ MonoBehaviour:
   playerStatsRuntime:
     totalExp: 0
   statsSO: {fileID: 11400000, guid: ad9bf2a8f436bc04c93349ac7f367368, type: 2}
+  skills:
+  - {fileID: 11400000, guid: 27a15f06992a2874a97748ca86fd1e79, type: 2}
