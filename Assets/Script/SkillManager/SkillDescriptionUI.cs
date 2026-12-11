@@ -21,8 +21,12 @@ public class SkillDescriptionUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI typeText;
     [Tooltip("Mỗi ô là một cấp. Số ô nên bằng số cấp của skill.")]
     [SerializeField] private Image[] diamonds;
-    [SerializeField] private Color filledColor = Color.white;
-    [SerializeField] private Color emptyColor = new Color(1f, 1f, 1f, 0.25f);
+    [Tooltip("Frame 2: kim cương đặc, dùng cho cấp đã mở.")]
+    [SerializeField] private Sprite unlockedDiamondSprite;
+    [Tooltip("Frame 1: kim cương rỗng, dùng cho cấp chưa mở.")]
+    [SerializeField] private Sprite lockedDiamondSprite;
+    [Tooltip("Số ô luôn hiện frame 2 kể cả khi chưa nâng cấp. Đặt 1 để cấp 1 mặc định đã mở, đặt 0 nếu muốn tất cả là frame 1 lúc đầu.")]
+    [SerializeField, Min(0)] private int baseDiamondCount = 1;
 
     [Header("Chỉ số (nằm trong Content)")]
     [SerializeField] private TextMeshProUGUI statsText;
@@ -109,11 +113,17 @@ public class SkillDescriptionUI : MonoBehaviour
         if (nameText != null) nameText.text = skill.skillName;
         if (typeText != null) typeText.text = skill.skillType;
 
+        // Số ô hiện frame 2 = số cấp đã mở, nhưng ít nhất là baseDiamondCount
+        int filledCount = Mathf.Max(unlocked, baseDiamondCount);
+
         for (int i = 0; i < diamonds.Length; i++)
         {
             if (diamonds[i] == null) continue;
             diamonds[i].gameObject.SetActive(i < skill.LevelCount);
-            diamonds[i].color = i < unlocked ? filledColor : emptyColor;
+
+            // Đổi sprite thay vì đổi màu, giữ màu gốc của ảnh (color = trắng để không bị nhuộm)
+            diamonds[i].sprite = i < filledCount ? unlockedDiamondSprite : lockedDiamondSprite;
+            diamonds[i].color = Color.white;
         }
     }
 
